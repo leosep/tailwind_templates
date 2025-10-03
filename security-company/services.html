@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .pricing-card {
+            background: white;
+            border: 2px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .pricing-card:hover {
+            border-color: var(--picto-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .pricing-card.featured {
+            border-color: var(--picto-primary);
+            position: relative;
+        }
+        .pricing-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--picto-primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Comprehensive Security Services</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">Tailored protection solutions designed to meet the unique needs of your organization</p>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg text-center" data-aos="fade-up">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Physical Security</h3>
+                    <p class="text-gray-700 mb-6">Armed and unarmed personnel, access control, and perimeter protection for comprehensive physical security.</p>
+                    <a href="#physical" class="text-picto-primary font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Surveillance Systems</h3>
+                    <p class="text-gray-700 mb-6">Advanced CCTV, AI monitoring, and cloud-based storage solutions for 24/7 surveillance.</p>
+                    <a href="#surveillance" class="text-picto-primary font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Cybersecurity</h3>
+                    <p class="text-gray-700 mb-6">Network protection, data encryption, threat detection, and compliance management.</p>
+                    <a href="#cybersecurity" class="text-picto-primary font-semibold hover:underline">Learn More →</a>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="600">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Consulting Services</h3>
+                    <p class="text-gray-700 mb-6">Risk assessments, security planning, training programs, and regulatory compliance.</p>
+                    <a href="#consulting" class="text-picto-primary font-semibold hover:underline">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div id="physical" class="mb-20">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-picto-secondary mb-4">Physical Security Solutions</h2>
+                    <p class="text-xl text-gray-700">Comprehensive protection for your physical assets and personnel</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <h3 class="text-2xl font-semibold text-picto-secondary mb-6">Professional Security Personnel</h3>
+                        <ul class="space-y-3 text-gray-700 mb-6">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Armed and unarmed security guards with advanced training
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                24/7 patrol services and emergency response teams
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Access control systems and visitor management
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Crowd management and event security
+                            </li>
+                        </ul>
+                    </div>
+                    <div data-aos="fade-left">
+                        <img src="https://via.placeholder.com/600x400?text=Security+Personnel" alt="Security Personnel" class="w-full rounded-xl shadow-lg">
+                    </div>
+                </div>
+            </div>
+
+            <div id="surveillance" class="mb-20">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-picto-secondary mb-4">Advanced Surveillance Systems</h2>
+                    <p class="text-xl text-gray-700">Cutting-edge technology for comprehensive monitoring and protection</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <img src="https://via.placeholder.com/600x400?text=Surveillance+Systems" alt="Surveillance Systems" class="w-full rounded-xl shadow-lg">
+                    </div>
+                    <div data-aos="fade-left">
+                        <h3 class="text-2xl font-semibold text-picto-secondary mb-6">State-of-the-Art Monitoring</h3>
+                        <ul class="space-y-3 text-gray-700 mb-6">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                High-definition CCTV cameras with 4K resolution
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                AI-powered video analytics and facial recognition
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Night vision and thermal imaging capabilities
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-picto-primary mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Cloud-based storage and remote access
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cybersecurity" class="mb-20">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-picto-secondary mb-4">Cybersecurity Protection</h2>
+                    <p class="text-xl text-gray-700">Comprehensive digital security solutions for the modern enterprise</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="card-hover bg-security p-8 rounded-xl" data-aos="fade-up">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Network Security</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Firewall management</li>
+                            <li>• Intrusion detection</li>
+                            <li>• VPN solutions</li>
+                            <li>• DDoS protection</li>
+                        </ul>
+                    </div>
+                    <div class="card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Data Protection</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Encryption services</li>
+                            <li>• Backup solutions</li>
+                            <li>• Data loss prevention</li>
+                            <li>• Secure file sharing</li>
+                        </ul>
+                    </div>
+                    <div class="card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Compliance & Training</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• GDPR compliance</li>
+                            <li>• Employee training</li>
+                            <li>• Security audits</li>
+                            <li>• Incident response</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="consulting">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-picto-secondary mb-4">Security Consulting Services</h2>
+                    <p class="text-xl text-gray-700">Expert guidance to strengthen your security posture</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up">
+                        <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Risk Assessment</h3>
+                        <p class="text-gray-700 mb-4">Comprehensive evaluation of security vulnerabilities and threats using industry-standard methodologies.</p>
+                        <div class="text-2xl font-bold text-picto-primary">$800</div>
+                    </div>
+                    <div class="card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Security Planning</h3>
+                        <p class="text-gray-700 mb-4">Development of customized security strategies and implementation roadmaps for your organization.</p>
+                        <div class="text-2xl font-bold text-picto-primary">$1,200</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Service Packages</h2>
+                <p class="text-xl text-gray-700">Flexible pricing options to meet your security needs</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="pricing-card p-8 rounded-xl text-center" data-aos="fade-up">
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Basic</h3>
+                    <div class="text-4xl font-bold text-picto-primary mb-6">$2,500<span class="text-lg font-normal">/month</span></div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li>• 24/7 monitoring</li>
+                        <li>• Basic surveillance</li>
+                        <li>• Access control</li>
+                        <li>• Emergency response</li>
+                        <li>• Monthly reports</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary w-full">Get Started</a>
+                </div>
+                <div class="pricing-card featured p-8 rounded-xl text-center" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Professional</h3>
+                    <div class="text-4xl font-bold text-picto-primary mb-6">$4,500<span class="text-lg font-normal">/month</span></div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li>• Everything in Basic</li>
+                        <li>• AI surveillance</li>
+                        <li>• Cybersecurity monitoring</li>
+                        <li>• On-site security personnel</li>
+                        <li>• Advanced analytics</li>
+                        <li>• Priority support</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary w-full">Get Started</a>
+                </div>
+                <div class="pricing-card p-8 rounded-xl text-center" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Enterprise</h3>
+                    <div class="text-4xl font-bold text-picto-primary mb-6">Custom<span class="text-lg font-normal"> pricing</span></div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li>• Everything in Professional</li>
+                        <li>• Custom integrations</li>
+                        <li>• Dedicated security team</li>
+                        <li>• 24/7 on-site presence</li>
+                        <li>• Executive protection</li>
+                        <li>• Crisis management</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline btn-primary w-full">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-700">Real results from our security implementations</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="card-hover bg-security p-8 rounded-xl" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/80x80?text=TC" alt="TechCorp" class="w-16 h-16 rounded-lg mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold text-picto-secondary">TechCorp Headquarters</h3>
+                            <p class="text-gray-700">500+ employee campus</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"SecureGuard's integrated security solution reduced our incident response time by 75% and improved overall safety metrics across our campus."</p>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">75%</div>
+                            <div class="text-sm text-gray-700">Faster Response</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">99.8%</div>
+                            <div class="text-sm text-gray-700">Uptime</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">$2.3M</div>
+                            <div class="text-sm text-gray-700">Cost Savings</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/80x80?text=FC" alt="FinanceCorp" class="w-16 h-16 rounded-lg mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold text-picto-secondary">FinanceCorp Data Center</h3>
+                            <p class="text-gray-700">Tier 4 facility</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"The cybersecurity implementation provided by SecureGuard has been instrumental in maintaining our compliance and protecting sensitive financial data."</p>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">100%</div>
+                            <div class="text-sm text-gray-700">Compliance</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">0</div>
+                            <div class="text-sm text-gray-700">Breaches</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-picto-primary">24/7</div>
+                            <div class="text-sm text-gray-700">Monitoring</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Ready to Secure Your Business?</h2>
+            <p class="text-xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Get a customized security assessment and quote today</p>
+            <a href="contact.html" class="bg-white text-picto-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="400">Request Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+</html>

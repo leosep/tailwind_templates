@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 1rem;
+            height: 1rem;
+            background-color: var(--picto-primary);
+            border-radius: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 0.45rem;
+            top: 2rem;
+            width: 2px;
+            height: calc(100% - 1rem);
+            background-color: #e2e8f0;
+        }
+        .timeline-item:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">About SecureGuard Security</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">Excellence in security since 2005, protecting what matters most to our clients</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://via.placeholder.com/600x400?text=Security+Team" alt="Security Team" class="w-full rounded-xl shadow-xl">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-3xl font-bold text-picto-secondary mb-6">Excellence in Security Since 2005</h2>
+                    <p class="text-gray-700 mb-6 text-lg">SecureGuard Security Services has been the trusted partner for comprehensive protection solutions across industries. With nearly two decades of experience, our licensed and certified professionals deliver peace of mind through cutting-edge technology and proven methodologies.</p>
+                    <p class="text-gray-700 mb-6 text-lg">We serve Fortune 500 companies, government agencies, and private clients, providing tailored security solutions that adapt to evolving threats. Our commitment to excellence has made us the industry leader in integrated security services.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-picto-primary text-white px-4 py-2 rounded-lg font-semibold">18+ Years Experience</div>
+                        <div class="bg-picto-primary text-white px-4 py-2 rounded-lg font-semibold">500+ Clients</div>
+                        <div class="bg-picto-primary text-white px-4 py-2 rounded-lg font-semibold">24/7 Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Timeline -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Our Journey</h2>
+                <p class="text-xl text-gray-700">Milestones that shaped our commitment to security excellence</p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline-item mb-8" data-aos="fade-up">
+                    <div class="bg-security p-6 rounded-lg border-l-4 border-picto-primary">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">2005 - Foundation</h3>
+                        <p class="text-gray-700">SecureGuard Security Services founded with a vision to provide unparalleled protection services using innovative technology and trained professionals.</p>
+                    </div>
+                </div>
+                <div class="timeline-item mb-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-security p-6 rounded-lg border-l-4 border-picto-primary">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">2010 - Technology Integration</h3>
+                        <p class="text-gray-700">Pioneered the integration of advanced surveillance systems and AI-powered monitoring solutions, setting new industry standards.</p>
+                    </div>
+                </div>
+                <div class="timeline-item mb-8" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-security p-6 rounded-lg border-l-4 border-picto-primary">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">2015 - National Expansion</h3>
+                        <p class="text-gray-700">Expanded operations nationwide, serving major corporations and government agencies with comprehensive security solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item mb-8" data-aos="fade-up" data-aos-delay="600">
+                    <div class="bg-security p-6 rounded-lg border-l-4 border-picto-primary">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">2020 - Cybersecurity Focus</h3>
+                        <p class="text-gray-700">Launched comprehensive cybersecurity division to address growing digital threats and data protection needs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="800">
+                    <div class="bg-security p-6 rounded-lg border-l-4 border-picto-primary">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">2024 - Innovation Leadership</h3>
+                        <p class="text-gray-700">Achieved industry leadership through continuous innovation, advanced training programs, and client-centric service delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Our Mission & Values</h2>
+                <p class="text-xl text-gray-700">The principles that guide our commitment to security excellence</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Protection</h3>
+                    <p class="text-gray-700">Uncompromising commitment to safeguarding lives, assets, and information with the highest standards of security and integrity.</p>
+                </div>
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Integrity</h3>
+                    <p class="text-gray-700">Ethical practices, transparent operations, and reliable service that clients can depend on in every situation.</p>
+                </div>
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-4">Innovation</h3>
+                    <p class="text-gray-700">Leveraging the latest technology and methodologies to stay ahead of emerging security challenges and threats.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Leadership Team</h2>
+                <p class="text-xl text-gray-700">Experienced professionals dedicated to your security</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/200x200?text=CEO" alt="CEO" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">Sarah Johnson</h3>
+                    <p class="text-picto-primary font-medium mb-4">Chief Executive Officer</p>
+                    <p class="text-gray-700">20+ years in security leadership, former military intelligence officer with expertise in risk management and strategic planning.</p>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/200x200?text=CTO" alt="CTO" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">Michael Chen</h3>
+                    <p class="text-picto-primary font-medium mb-4">Chief Technology Officer</p>
+                    <p class="text-gray-700">Cybersecurity expert with 15+ years experience in network security, AI implementation, and digital transformation initiatives.</p>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://via.placeholder.com/200x200?text=CFO" alt="CFO" class="w-32 h-32 rounded-full mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">David Rodriguez</h3>
+                    <p class="text-picto-primary font-medium mb-4">Chief Operations Officer</p>
+                    <p class="text-gray-700">Operations specialist with extensive experience in large-scale security deployments and team management across multiple industries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Ready to Partner with Us?</h2>
+            <p class="text-xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Discover how SecureGuard can protect your organization</p>
+            <a href="contact.html" class="bg-white text-picto-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="400">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .blog-category {
+            cursor: pointer;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+        .blog-category.active {
+            background-color: var(--picto-primary);
+            color: white;
+            border-color: var(--picto-primary);
+        }
+        .featured-post {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Security Insights</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">Expert analysis, industry trends, and security best practices from our professionals</p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="featured-post rounded-xl p-8 md:p-12" data-aos="fade-up">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <div class="flex items-center mb-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium mr-3">Featured</span>
+                            <span class="text-picto-primary font-medium">AI & Technology</span>
+                        </div>
+                        <h2 class="text-3xl font-bold text-picto-secondary mb-4">The Future of AI-Powered Security Systems</h2>
+                        <p class="text-gray-700 text-lg mb-6">How artificial intelligence is revolutionizing threat detection, response capabilities, and predictive security measures in modern organizations.</p>
+                        <div class="flex items-center mb-6">
+                            <img src="https://via.placeholder.com/40x40?text=DR" alt="Author" class="w-10 h-10 rounded-full mr-3">
+                            <div>
+                                <div class="font-semibold text-picto-secondary">Dr. Sarah Chen</div>
+                                <div class="text-gray-500 text-sm">Chief Technology Officer • October 15, 2024</div>
+                            </div>
+                        </div>
+                        <a href="#" class="bg-picto-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all hover:scale-105">Read Full Article</a>
+                    </div>
+                    <div>
+                        <img src="https://via.placeholder.com/600x400?text=AI+Security" alt="AI Security" class="w-full rounded-xl shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                <div class="blog-category active" onclick="filterBlog('all')">All Posts</div>
+                <div class="blog-category" onclick="filterBlog('cybersecurity')">Cybersecurity</div>
+                <div class="blog-category" onclick="filterBlog('physical')">Physical Security</div>
+                <div class="blog-category" onclick="filterBlog('technology')">Technology</div>
+                <div class="blog-category" onclick="filterBlog('compliance')">Compliance</div>
+                <div class="blog-category" onclick="filterBlog('best-practices')">Best Practices</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Post 1 -->
+                <article class="blog-post cybersecurity card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/400x250?text=Cyber+Threats" alt="Cyber Threats" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs font-medium">Cybersecurity</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Emerging Cybersecurity Threats in 2024</h3>
+                        <p class="text-gray-700 mb-4">Understanding the latest cyber threats including AI-powered attacks, supply chain vulnerabilities, and zero-day exploits that are reshaping the threat landscape.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=MC" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Mike Chen</div>
+                                    <div class="text-xs text-gray-500">Oct 8, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-post physical card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/400x250?text=Physical+Security" alt="Physical Security" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs font-medium">Physical Security</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Modern Physical Security Best Practices</h3>
+                        <p class="text-gray-700 mb-4">Essential guidelines for maintaining robust physical security in commercial environments, including access control, surveillance, and emergency response protocols.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=JR" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Jennifer Rodriguez</div>
+                                    <div class="text-xs text-gray-500">Oct 1, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-post technology card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://via.placeholder.com/400x250?text=IoT+Security" alt="IoT Security" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-medium">Technology</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Securing IoT Devices in Enterprise Networks</h3>
+                        <p class="text-gray-700 mb-4">Comprehensive strategies for protecting Internet of Things devices from cyber threats, including network segmentation and continuous monitoring approaches.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=DR" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Dr. Sarah Chen</div>
+                                    <div class="text-xs text-gray-500">Sep 24, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-post compliance card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/400x250?text=Compliance" alt="Compliance" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs font-medium">Compliance</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Navigating GDPR and Data Protection Regulations</h3>
+                        <p class="text-gray-700 mb-4">A comprehensive guide to GDPR compliance, data protection strategies, and implementing privacy-by-design principles in your security framework.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=AL" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Alex Liu</div>
+                                    <div class="text-xs text-gray-500">Sep 17, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-post best-practices card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/400x250?text=Risk+Assessment" alt="Risk Assessment" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-xs font-medium">Best Practices</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Conducting Comprehensive Security Risk Assessments</h3>
+                        <p class="text-gray-700 mb-4">A detailed methodology for identifying, evaluating, and mitigating security vulnerabilities across physical, digital, and operational domains.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=MC" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Mike Chen</div>
+                                    <div class="text-xs text-gray-500">Sep 10, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-post physical card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://via.placeholder.com/400x250?text=Emergency+Response" alt="Emergency Response" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs font-medium">Physical Security</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-3">Building Effective Emergency Response Plans</h3>
+                        <p class="text-gray-700 mb-4">Developing comprehensive emergency response protocols for various security incidents, including active shooter situations and natural disasters.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://via.placeholder.com/32x32?text=JR" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <div>
+                                    <div class="text-sm font-medium text-picto-secondary">Jennifer Rodriguez</div>
+                                    <div class="text-xs text-gray-500">Sep 3, 2024</div>
+                                </div>
+                            </div>
+                            <a href="#" class="text-picto-primary font-medium hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Spotlights -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Meet Our Experts</h2>
+                <p class="text-xl text-gray-700">Industry leaders sharing their knowledge and insights</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up">
+                    <img src="https://via.placeholder.com/120x120?text=DR" alt="Dr. Sarah Chen" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">Dr. Sarah Chen</h3>
+                    <p class="text-picto-primary font-medium mb-4">Chief Technology Officer</p>
+                    <p class="text-gray-700 mb-4">PhD in Cybersecurity, 15+ years in threat intelligence and AI-driven security solutions. Published author on emerging cyber threats.</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">LinkedIn</a>
+                        <span class="text-gray-400">•</span>
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">Publications</a>
+                    </div>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/120x120?text=MC" alt="Mike Chen" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">Mike Chen</h3>
+                    <p class="text-picto-primary font-medium mb-4">Senior Security Consultant</p>
+                    <p class="text-gray-700 mb-4">Former FBI cyber investigator with expertise in digital forensics and incident response. CISSP certified with 12+ years experience.</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">LinkedIn</a>
+                        <span class="text-gray-400">•</span>
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">Certifications</a>
+                    </div>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://via.placeholder.com/120x120?text=JR" alt="Jennifer Rodriguez" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-2">Jennifer Rodriguez</h3>
+                    <p class="text-picto-primary font-medium mb-4">Physical Security Director</p>
+                    <p class="text-gray-700 mb-4">Former military police officer with 18+ years in physical security management. Expert in large-scale event security and crisis management.</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">LinkedIn</a>
+                        <span class="text-gray-400">•</span>
+                        <a href="#" class="text-picto-primary hover:text-picto-secondary">Experience</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Stay Informed</h2>
+            <p class="text-xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Subscribe to our newsletter for the latest security insights and industry updates</p>
+            <div class="max-w-md mx-auto" data-aos="fade-up" data-aos-delay="400">
+                <div class="flex">
+                    <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-white">
+                    <button class="bg-white text-picto-primary px-6 py-3 rounded-r-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        function filterBlog(category) {
+            const posts = document.querySelectorAll('.blog-post');
+            const categories = document.querySelectorAll('.blog-category');
+
+            // Update active category
+            categories.forEach(cat => cat.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter posts
+            posts.forEach(post => {
+                if (category === 'all' || post.classList.contains(category)) {
+                    post.style.display = 'block';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

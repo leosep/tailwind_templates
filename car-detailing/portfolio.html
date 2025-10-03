@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Elite Car Detailing</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">Elite Car Detailing</div>
+            <nav class="md:flex items-center">
+                <ul class="hidden md:flex menu menu-horizontal">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="process.html">Process</a></li>
+                    <li><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="py-16 fade-in-section">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center mb-12">Our Portfolio</h1>
+            <p class="text-xl text-center mb-16">Showcasing our expertise in transforming vehicles to their optimal condition</p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=Luxury+Sedan+Restoration" alt="Luxury Sedan Restoration" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Luxury Sedan Restoration</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Luxury Sedan Restoration</h3>
+                        <p class="mb-4">Complete exterior and interior detailing for a high-end Mercedes-Benz.</p>
+                        <span class="text-accent-gold font-medium cursor-pointer hover:underline">View Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=SUV+Deep+Clean" alt="SUV Deep Clean" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">SUV Deep Clean</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">SUV Deep Clean</h3>
+                        <p class="mb-4">Comprehensive detailing service for a family SUV, including leather conditioning.</p>
+                        <span class="text-accent-gold font-medium cursor-pointer hover:underline">View Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=Classic+Car+Preservation" alt="Classic Car Preservation" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Classic Car Preservation</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Classic Car Preservation</h3>
+                        <p class="mb-4">Specialized care for vintage vehicles using period-appropriate techniques.</p>
+                        <span class="text-accent-gold font-medium cursor-pointer hover:underline">View Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=Sports+Car+Polish" alt="Sports Car Polish" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Sports Car Polish</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Sports Car Polish</h3>
+                        <p class="mb-4">High-performance detailing for exotic sports cars with ceramic coating.</p>
+                        <span class="text-accent-gold font-medium cursor-pointer hover:underline">View Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=Corporate+Fleet+Maintenance" alt="Corporate Fleet Maintenance" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Corporate Fleet Maintenance</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Corporate Fleet Maintenance</h3>
+                        <p class="mb-4">Ongoing detailing program for business vehicle fleets.</p>
+                        <span class="text-accent-gold font-medium cursor-pointer hover:underline">View Details</span>
+                    </div>
+                </div>
+                <div class="gallery-item card overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300?text=Paint+Correction+Showcase" alt="Paint Correction Showcase" class="w-full h-48 object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Paint Correction Showcase</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Paint Correction Showcase</h3>
+                        <p class="mb-4">Before and after results of advanced paint correction techniques.</p>
+                        <div class="mt-4">
+                            <div class="flex space-x-2">
+                                <button class="btn btn-secondary text-xs py-1 px-2" onclick="showBeforeAfter('before')">Before</button>
+                                <button class="btn btn-secondary text-xs py-1 px-2" onclick="showBeforeAfter('after')">After</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 Elite Car Detailing. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

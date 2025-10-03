@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TechLaptops Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-silver">
+    <!-- Header -->
+    <header class="bg-white shadow-soft sticky top-0 z-50 animate-fade-in">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-800 hover-lift">TechLaptops Pro</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-[16px] font-medium md:shrink-0">
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="index.html">Home</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="about.html">About</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="process.html">Process</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="services.html">Services</a></li>
+                </ul>
+                <button id="theme-toggle" class="btn btn-ghost btn-circle ml-4 hover-scale" data-tooltip="Toggle theme">🌙</button>
+                <a class="btn btn-primary ml-4 hover-lift" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-20" data-aos="fade-in">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center mb-16 animate-slide-in-left">About TechLaptops Pro</h1>
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://via.placeholder.com/600x400?text=Premium+Laptops" alt="Premium Laptops" class="w-full rounded-lg shadow-strong hover-scale">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-3xl font-semibold mb-6 text-blue-800">Your Trusted Source for Premium Laptops Since 2012</h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">TechLaptops Pro has been the premier destination for discerning professionals seeking the finest laptops available. With over a decade of experience, we curate only the highest-quality devices from leading manufacturers, ensuring every laptop meets our rigorous standards for performance, reliability, and innovation.</p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">Our expert team provides personalized guidance, helping businesses and individuals find the perfect laptop for their specific needs. From enterprise deployments to personal workstations, we deliver exceptional products backed by comprehensive support and warranty services.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">5000+</div>
+                            <div class="text-sm text-gray-600">Laptops Sold</div>
+                        </div>
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600">12+</div>
+                            <div class="text-sm text-gray-600">Years Experience</div>
+                        </div>
+                    </div>
+                    <a href="services.html" class="btn btn-primary hover-lift">Explore Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="bg-white py-20" data-aos="fade-up">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 animate-fade-in">Our Mission & Values</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card p-8 animate-bounce-in" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-blue-800">Quality First</h3>
+                    <p class="text-gray-600 leading-relaxed">Only the finest laptops from trusted manufacturers, rigorously tested for performance, durability, and reliability. Every device undergoes comprehensive quality assurance.</p>
+                </div>
+                <div class="text-center card p-8 animate-bounce-in" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-blue-800">Expertise & Innovation</h3>
+                    <p class="text-gray-600 leading-relaxed">Deep technical knowledge and industry insights to guide your laptop selection. We stay ahead of technology trends to provide cutting-edge solutions.</p>
+                </div>
+                <div class="text-center card p-8 animate-bounce-in" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-blue-800">Customer-Centric</h3>
+                    <p class="text-gray-600 leading-relaxed">Personalized service and ongoing support to ensure your complete satisfaction. Your success is our priority, with dedicated account management for enterprise clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-gray-50" data-aos="fade-up">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 animate-slide-in-right">Meet Our Expert Team</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card p-6 animate-fade-in" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://via.placeholder.com/200x200?text=Sarah+Johnson" alt="Sarah Johnson" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-blue-200">
+                    <h3 class="text-xl font-semibold mb-2">Sarah Johnson</h3>
+                    <p class="text-blue-600 mb-2">Chief Technology Officer</p>
+                    <p class="text-gray-600 text-sm">15+ years in enterprise IT solutions and laptop procurement</p>
+                </div>
+                <div class="text-center card p-6 animate-fade-in" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/200x200?text=Michael+Chen" alt="Michael Chen" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-blue-200">
+                    <h3 class="text-xl font-semibold mb-2">Michael Chen</h3>
+                    <p class="text-blue-600 mb-2">Lead Product Specialist</p>
+                    <p class="text-gray-600 text-sm">Former Dell engineer with expertise in gaming and creative workstations</p>
+                </div>
+                <div class="text-center card p-6 animate-fade-in" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://via.placeholder.com/200x200?text=Emily+Rodriguez" alt="Emily Rodriguez" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-blue-200">
+                    <h3 class="text-xl font-semibold mb-2">Emily Rodriguez</h3>
+                    <p class="text-blue-600 mb-2">Customer Success Manager</p>
+                    <p class="text-gray-600 text-sm">Dedicated to ensuring client satisfaction with personalized support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-blue-400">TechLaptops Pro</h3>
+                    <p class="text-gray-300 mb-4">Your trusted source for premium laptops since 2012. We specialize in business, creative, and gaming laptops with expert consultation and support.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Follow us on Twitter">🐦</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Like us on Facebook">📘</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Follow us on LinkedIn">💼</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Subscribe on YouTube">📺</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-blue-400 transition">About Us</a></li>
+                        <li><a href="process.html" class="text-gray-300 hover:text-blue-400 transition">Our Process</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-blue-400 transition">Contact</a></li>
+                        <li><a href="blog.html" class="text-gray-300 hover:text-blue-400 transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Laptop Sales</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Consultation</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Setup & Support</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Enterprise Solutions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Warranty</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Returns</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Track Order</a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <p class="text-sm text-gray-400">📞 1-800-TECH-LAP</p>
+                        <p class="text-sm text-gray-400">✉️ support@techlaptopspro.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400">&copy; 2024 TechLaptops Pro. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - TechLaptops Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-silver">
+    <!-- Header -->
+    <header class="bg-white shadow-soft sticky top-0 z-50 animate-fade-in">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-800 hover-lift">TechLaptops Pro</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-[16px] font-medium md:shrink-0">
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="index.html">Home</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="about.html">About</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="process.html">Process</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-blue-600 px-5 py-3 mx-1 transition-colors duration-300" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover-lift" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="py-20" data-aos="fade-in">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center mb-6 animate-slide-in-left">Premium Laptop Collection</h1>
+            <p class="text-xl text-center text-gray-600 mb-16 animate-fade-in">Discover our handpicked selection of premium laptops from leading manufacturers, each chosen for exceptional performance and reliability</p>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12 animate-fade-in" data-aos="fade-up">
+                <button class="btn btn-primary filter-btn active" data-filter="all">All Laptops</button>
+                <button class="btn btn-outline filter-btn" data-filter="business">Business</button>
+                <button class="btn btn-outline filter-btn" data-filter="creative">Creative</button>
+                <button class="btn btn-outline filter-btn" data-filter="gaming">Gaming</button>
+                <button class="btn btn-outline filter-btn" data-filter="student">Student</button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="laptop-grid">
+                <div class="product-card animate-bounce-in business" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://via.placeholder.com/400x300?text=Dell+XPS+13" alt="Dell XPS 13" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">Dell XPS 13</h3>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Business</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Ultra-portable 13.3" laptop with InfinityEdge display, perfect for business professionals on the go.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>Intel Core i7-1165G7</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>16GB LPDDR4X</span></div>
+                            <div class="flex justify-between text-sm"><span>Storage:</span><span>512GB SSD</span></div>
+                            <div class="flex justify-between text-sm"><span>Battery:</span><span>Up to 12 hours</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$1,299</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card animate-bounce-in creative" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://via.placeholder.com/400x300?text=MacBook+Pro+16" alt="MacBook Pro 16" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">MacBook Pro 16"</h3>
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Creative</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Professional-grade laptop with M1 Pro chip, Liquid Retina XDR display for creative professionals.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>Apple M1 Pro</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>16GB Unified</span></div>
+                            <div class="flex justify-between text-sm"><span>Storage:</span><span>512GB SSD</span></div>
+                            <div class="flex justify-between text-sm"><span>Display:</span><span>16" Liquid Retina XDR</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$2,499</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card animate-bounce-in gaming" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://via.placeholder.com/400x300?text=Razer+Blade+15" alt="Razer Blade 15" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">Razer Blade 15</h3>
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Gaming</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">High-performance gaming laptop with RTX 3070 Ti, 240Hz display, and advanced cooling system.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>Intel Core i7-11800H</span></div>
+                            <div class="flex justify-between text-sm"><span>Graphics:</span><span>RTX 3070 Ti</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>16GB DDR4</span></div>
+                            <div class="flex justify-between text-sm"><span>Display:</span><span>15.6" 240Hz QHD</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$2,799</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card animate-bounce-in business" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://via.placeholder.com/400x300?text=HP+EliteBook+x360" alt="HP EliteBook x360" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">HP EliteBook x360</h3>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Business</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">2-in-1 convertible laptop with enterprise security features and all-day battery life.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>Intel Core i5-1135G7</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>16GB DDR4</span></div>
+                            <div class="flex justify-between text-sm"><span>Storage:</span><span>512GB SSD</span></div>
+                            <div class="flex justify-between text-sm"><span>Security:</span><span>HP Sure Start, HP Sure Click</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$1,499</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card animate-bounce-in student" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://via.placeholder.com/400x300?text=Lenovo+IdeaPad+3" alt="Lenovo IdeaPad 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">Lenovo IdeaPad 3</h3>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Student</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Affordable and reliable laptop for students with good performance and battery life for all-day use.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>AMD Ryzen 5 5500U</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>8GB DDR4</span></div>
+                            <div class="flex justify-between text-sm"><span>Storage:</span><span>256GB SSD</span></div>
+                            <div class="flex justify-between text-sm"><span>Display:</span><span>15.6" FHD</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$599</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card animate-bounce-in creative" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://via.placeholder.com/400x300?text=Dell+XPS+15" alt="Dell XPS 15" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-blue-800">Dell XPS 15</h3>
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Creative</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Powerful creative workstation with 4K OLED display and dedicated graphics for content creation.</p>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm"><span>Processor:</span><span>Intel Core i7-11800H</span></div>
+                            <div class="flex justify-between text-sm"><span>Graphics:</span><span>NVIDIA RTX 3050 Ti</span></div>
+                            <div class="flex justify-between text-sm"><span>RAM:</span><span>32GB DDR4</span></div>
+                            <div class="flex justify-between text-sm"><span>Display:</span><span>15.6" 4K OLED</span></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">$2,199</span>
+                            <a href="contact.html" class="btn btn-primary btn-sm hover-lift">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-blue-400">TechLaptops Pro</h3>
+                    <p class="text-gray-300 mb-4">Your trusted source for premium laptops since 2012. We specialize in business, creative, and gaming laptops with expert consultation and support.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Follow us on Twitter">🐦</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Like us on Facebook">📘</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Follow us on LinkedIn">💼</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" data-tooltip="Subscribe on YouTube">📺</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-blue-400 transition">About Us</a></li>
+                        <li><a href="process.html" class="text-gray-300 hover:text-blue-400 transition">Our Process</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-blue-400 transition">Contact</a></li>
+                        <li><a href="blog.html" class="text-gray-300 hover:text-blue-400 transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Laptop Sales</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Consultation</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Setup & Support</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition">Enterprise Solutions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Warranty</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Returns</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-blue-400 transition">Track Order</a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <p class="text-sm text-gray-400">📞 1-800-TECH-LAP</p>
+                        <p class="text-sm text-gray-400">✉️ support@techlaptopspro.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400">&copy; 2024 TechLaptops Pro. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 text-sm transition">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

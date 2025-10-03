@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - CloudFlow SaaS Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #1e3a8a;
+            --picto-secondary: #475569;
+            --picto-accent: #0891b2;
+            --picto-bg: #f1f5f9;
+            --picto-text: #0f172a;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-gradient-blue {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-weight: 400;
+            background-color: var(--picto-bg);
+        }
+        .enterprise-glow {
+            box-shadow: 0 0 20px rgba(30, 58, 138, 0.3);
+            transition: all 0.3s ease;
+        }
+        .enterprise-glow:hover {
+            box-shadow: 0 0 30px rgba(30, 58, 138, 0.5);
+            transform: translateY(-5px);
+        }
+        .gradient-text {
+            background: linear-gradient(45deg, #1e3a8a, #0891b2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(30, 58, 138, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(30, 58, 138, 0.6);
+            }
+        }
+        .animate-pulse-glow {
+            animation: pulse-glow 2s infinite;
+        }
+        .ripple {
+            position: relative;
+            overflow: hidden;
+        }
+        .ripple::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        .ripple:active::before {
+            width: 300px;
+            height: 300px;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-100">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 backdrop-blur-sm bg-white/90">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-slate-800">CloudFlow SaaS</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-[16px] font-medium md:shrink-0">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-sm xs:btn-md sm:btn-lg btn-primary ml-4" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h1 class="text-5xl font-bold text-slate-800 mb-6">Client Success Stories</h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">Real results from businesses transformed by CloudFlow SaaS solutions. Discover how our enterprise software drives measurable impact across industries.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 mb-16">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/600x400?text=Manufacturing+ERP+Implementation" alt="Manufacturing ERP" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">ERP System</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-slate-800">Global Manufacturing Leader</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A Fortune 500 manufacturing company implemented our comprehensive ERP system across 50+ facilities worldwide, revolutionizing their operations and supply chain management.</p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">40%</div>
+                                <div class="text-slate-500">Efficiency Improvement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">$2.5M</div>
+                                <div class="text-slate-500">Annual Savings</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="text-sm text-slate-500">Implementation: 8 months</div>
+                            <a href="#" class="text-blue-600 font-semibold hover:text-blue-800 transition">Read Full Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/600x400?text=Retail+CRM+Success" alt="Retail CRM" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 left-4 bg-cyan-600 text-white px-3 py-1 rounded-full text-sm font-semibold">CRM Platform</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-slate-800">Retail Chain Expansion</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A national retail chain deployed our CRM solution across 200+ stores, creating a unified customer experience and driving significant revenue growth.</p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">35%</div>
+                                <div class="text-slate-500">Customer Retention Increase</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">28%</div>
+                                <div class="text-slate-500">Revenue Growth</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="text-sm text-slate-500">Implementation: 6 months</div>
+                            <a href="#" class="text-cyan-600 font-semibold hover:text-cyan-800 transition">Read Full Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/600x400?text=Healthcare+HR+Management" alt="Healthcare HR" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 left-4 bg-slate-600 text-white px-3 py-1 rounded-full text-sm font-semibold">HR Management</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-slate-800">Healthcare Network</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A major healthcare provider implemented our HR management system for 10,000+ employees, ensuring compliance and improving workforce efficiency.</p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">50%</div>
+                                <div class="text-slate-500">Faster Onboarding</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">99.9%</div>
+                                <div class="text-slate-500">Compliance Rate</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="text-sm text-slate-500">Implementation: 4 months</div>
+                            <a href="#" class="text-slate-600 font-semibold hover:text-slate-800 transition">Read Full Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/600x400?text=Financial+Services+CRM" alt="Financial Services" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">CRM & Analytics</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-slate-800">Financial Services Firm</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A leading financial services company integrated our CRM and analytics platform, dramatically improving client response times and service quality.</p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">60%</div>
+                                <div class="text-slate-500">Faster Response Time</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold gradient-text">45%</div>
+                                <div class="text-slate-500">Client Satisfaction Increase</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div class="text-sm text-slate-500">Implementation: 5 months</div>
+                            <a href="#" class="text-green-600 font-semibold hover:text-green-800 transition">Read Full Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" data-aos="fade-up">
+                <div class="bg-slate-50 p-12 rounded-2xl">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-4">Ready to Join Our Success Stories?</h2>
+                    <p class="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">Discover how CloudFlow SaaS can transform your business operations and drive measurable results.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="contact.html" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 transition ripple">Start Your Transformation</a>
+                        <a href="services.html" class="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition">Explore Solutions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CloudFlow SaaS</h3>
+                    <p class="text-slate-400">Empowering enterprises with next-generation SaaS solutions for digital transformation.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Solutions</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="services.html" class="hover:text-white transition">CRM Platform</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">ERP System</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">HR Management</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Custom Development</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white transition">API Reference</a></li>
+                        <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center">
+                <p>&copy; 2024 CloudFlow SaaS Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

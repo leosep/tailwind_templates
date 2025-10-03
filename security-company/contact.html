@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .contact-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .contact-card:hover {
+            border-color: var(--picto-primary);
+            box-shadow: 0 10px 30px rgba(15, 118, 110, 0.1);
+        }
+        .form-tab {
+            cursor: pointer;
+            padding: 12px 24px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        .form-tab.active {
+            border-bottom-color: var(--picto-primary);
+            color: var(--picto-primary);
+        }
+        .form-section {
+            display: none;
+        }
+        .form-section.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Contact SecureGuard</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">Get in touch with our security experts for personalized protection solutions</p>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="contact-card p-8 rounded-xl text-center" data-aos="fade-up">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Call Us</h3>
+                    <p class="text-gray-700 mb-4">Speak directly with our security consultants</p>
+                    <a href="tel:+15559876543" class="text-picto-primary font-semibold hover:underline">(555) 987-6543</a>
+                </div>
+                <div class="contact-card p-8 rounded-xl text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Email Us</h3>
+                    <p class="text-gray-700 mb-4">Send us your questions and requirements</p>
+                    <a href="mailto:info@secureguardsecurity.com" class="text-picto-primary font-semibold hover:underline">info@secureguardsecurity.com</a>
+                </div>
+                <div class="contact-card p-8 rounded-xl text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Emergency</h3>
+                    <p class="text-gray-700 mb-4">24/7 emergency response line</p>
+                    <a href="tel:+15551234567" class="text-red-600 font-semibold hover:underline">(555) 123-4567</a>
+                </div>
+            </div>
+
+            <!-- Contact Forms -->
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+                    <div class="border-b border-gray-200">
+                        <div class="flex">
+                            <div class="form-tab active" onclick="showForm('general')">General Inquiry</div>
+                            <div class="form-tab" onclick="showForm('service')">Service Request</div>
+                            <div class="form-tab" onclick="showForm('emergency')">Emergency Contact</div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <!-- General Inquiry Form -->
+                        <div id="general-form" class="form-section active">
+                            <h3 class="text-2xl font-semibold text-picto-secondary mb-6">General Inquiry</h3>
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                    <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                    <textarea rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-picto-primary text-white py-4 rounded-lg font-semibold hover:bg-opacity-90 transition-all hover:scale-105">Send Message</button>
+                            </form>
+                        </div>
+
+                        <!-- Service Request Form -->
+                        <div id="service-form" class="form-section">
+                            <h3 class="text-2xl font-semibold text-picto-secondary mb-6">Service Request</h3>
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Company Name</label>
+                                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Contact Person</label>
+                                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                        <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Service Interest</label>
+                                    <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                        <option>Physical Security</option>
+                                        <option>Surveillance Systems</option>
+                                        <option>Cybersecurity</option>
+                                        <option>Consulting Services</option>
+                                        <option>Emergency Response</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Project Timeline</label>
+                                    <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                        <option>ASAP</option>
+                                        <option>Within 1 month</option>
+                                        <option>Within 3 months</option>
+                                        <option>Planning phase</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Project Details</label>
+                                    <textarea rows="6" placeholder="Please describe your security needs, location, size of facility, current security measures, etc." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-picto-primary text-white py-4 rounded-lg font-semibold hover:bg-opacity-90 transition-all hover:scale-105">Request Consultation</button>
+                            </form>
+                        </div>
+
+                        <!-- Emergency Contact Form -->
+                        <div id="emergency-form" class="form-section">
+                            <h3 class="text-2xl font-semibold text-picto-secondary mb-6">Emergency Contact</h3>
+                            <div class="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
+                                <div class="flex items-center">
+                                    <svg class="w-6 h-6 text-red-600 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                                    </svg>
+                                    <p class="text-red-800 font-medium">For immediate emergencies, please call our 24/7 emergency line: <a href="tel:+15551234567" class="underline">(555) 123-4567</a></p>
+                                </div>
+                            </div>
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Contact Number</label>
+                                        <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Location</label>
+                                    <input type="text" placeholder="Address or location of the incident" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Nature of Emergency</label>
+                                    <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all">
+                                        <option>Security breach</option>
+                                        <option>Medical emergency</option>
+                                        <option>Fire alarm</option>
+                                        <option>Suspicious activity</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Details</label>
+                                    <textarea rows="4" placeholder="Please provide as much detail as possible about the situation" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-picto-primary focus:border-transparent transition-all"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-red-600 text-white py-4 rounded-lg font-semibold hover:bg-red-700 transition-all hover:scale-105">Submit Emergency Report</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Our Locations</h2>
+                <p class="text-xl text-gray-700">Serving clients nationwide with local expertise</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-6">Headquarters</h3>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex items-start">
+                            <svg class="w-6 h-6 text-picto-primary mr-4 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <div>
+                                <p class="font-medium">456 Security Boulevard</p>
+                                <p class="text-gray-700">Protection City, PC 12345</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 text-picto-primary mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <p class="text-gray-700">(555) 987-6543</p>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 text-picto-primary mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <p class="text-gray-700">info@secureguardsecurity.com</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1!2d-73.9!3d40.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDAuNzAwMDAwMDAwMDAwMDAw!5e0!3m2!1sen!2sus!4v1234567890!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold text-picto-secondary mb-6">Regional Offices</h3>
+                    <div class="space-y-6">
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <h4 class="font-semibold text-picto-secondary mb-2">West Coast Office</h4>
+                            <p class="text-gray-700 mb-2">123 Technology Drive, Silicon Valley, CA 94000</p>
+                            <p class="text-gray-700">(555) 111-2222</p>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <h4 class="font-semibold text-picto-secondary mb-2">Midwest Office</h4>
+                            <p class="text-gray-700 mb-2">456 Industrial Blvd, Chicago, IL 60601</p>
+                            <p class="text-gray-700">(555) 333-4444</p>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <h4 class="font-semibold text-picto-secondary mb-2">Southeast Office</h4>
+                            <p class="text-gray-700 mb-2">789 Commerce Street, Atlanta, GA 30301</p>
+                            <p class="text-gray-700">(555) 555-6666</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        function showForm(formType) {
+            // Hide all forms
+            document.querySelectorAll('.form-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.querySelectorAll('.form-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Show selected form
+            document.getElementById(formType + '-form').classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

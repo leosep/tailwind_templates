@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .portfolio-filter {
+            cursor: pointer;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        .portfolio-filter.active {
+            background-color: var(--picto-primary);
+            color: white;
+        }
+        .portfolio-item {
+            display: block;
+        }
+        .metric-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Our Portfolio</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">Showcasing excellence in security solutions across diverse industries</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Stats -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center metric-card p-6 rounded-lg" data-aos="fade-up">
+                    <div class="text-4xl font-bold text-picto-primary mb-2">200+</div>
+                    <div class="text-gray-700">Projects Completed</div>
+                </div>
+                <div class="text-center metric-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl font-bold text-picto-primary mb-2">98%</div>
+                    <div class="text-gray-700">Client Satisfaction</div>
+                </div>
+                <div class="text-center metric-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl font-bold text-picto-primary mb-2">50+</div>
+                    <div class="text-gray-700">Industries Served</div>
+                </div>
+                <div class="text-center metric-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl font-bold text-picto-primary mb-2">24/7</div>
+                    <div class="text-gray-700">Support Provided</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                <div class="portfolio-filter active" onclick="filterPortfolio('all')">All Projects</div>
+                <div class="portfolio-filter" onclick="filterPortfolio('corporate')">Corporate</div>
+                <div class="portfolio-filter" onclick="filterPortfolio('retail')">Retail</div>
+                <div class="portfolio-filter" onclick="filterPortfolio('residential')">Residential</div>
+                <div class="portfolio-filter" onclick="filterPortfolio('government')">Government</div>
+                <div class="portfolio-filter" onclick="filterPortfolio('cybersecurity')">Cybersecurity</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <!-- Corporate Campus -->
+                <div class="portfolio-item corporate card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Corporate+Campus" alt="Corporate Campus" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Corporate</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">TechCorp Headquarters</h3>
+                        <p class="text-gray-700 mb-4">Complete security overhaul for a 500-acre corporate campus including advanced surveillance, access control, and cybersecurity measures.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">500+ employees</div>
+                            <div class="text-sm text-gray-500">18 months</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">99.9%</div>
+                                <div class="text-xs text-gray-700">Uptime</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">75%</div>
+                                <div class="text-xs text-gray-700">Cost Reduction</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">0</div>
+                                <div class="text-xs text-gray-700">Incidents</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Retail Chain -->
+                <div class="portfolio-item retail card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Retail+Chain" alt="Retail Chain" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Retail</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">MegaMart Chain</h3>
+                        <p class="text-gray-700 mb-4">Nationwide security implementation for 200+ retail locations with centralized monitoring and loss prevention systems.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">200 locations</div>
+                            <div class="text-sm text-gray-500">12 months</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">40%</div>
+                                <div class="text-xs text-gray-700">Loss Reduction</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">95%</div>
+                                <div class="text-xs text-gray-700">Response Time</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">$2.1M</div>
+                                <div class="text-xs text-gray-700">Savings</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Center -->
+                <div class="portfolio-item government card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Data+Center" alt="Data Center" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Government</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">Federal Data Center</h3>
+                        <p class="text-gray-700 mb-4">Tier 4 data center protection with biometric access, environmental monitoring, and advanced cybersecurity for government operations.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">Critical infrastructure</div>
+                            <div class="text-sm text-gray-500">8 months</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">100%</div>
+                                <div class="text-xs text-gray-700">Compliance</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">0</div>
+                                <div class="text-xs text-gray-700">Breaches</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">24/7</div>
+                                <div class="text-xs text-gray-700">Monitoring</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Residential Community -->
+                <div class="portfolio-item residential card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Residential+Community" alt="Residential Community" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Residential</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">Harmony Estates</h3>
+                        <p class="text-gray-700 mb-4">Gated community security with 24/7 patrol services, smart home integration, and emergency response systems for 500+ residents.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">500 residents</div>
+                            <div class="text-sm text-gray-500">6 months</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">98%</div>
+                                <div class="text-xs text-gray-700">Satisfaction</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">60%</div>
+                                <div class="text-xs text-gray-700">Incident Drop</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">24/7</div>
+                                <div class="text-xs text-gray-700">Coverage</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Security -->
+                <div class="portfolio-item corporate card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Event+Security" alt="Event Security" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Corporate</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">Annual Tech Conference</h3>
+                        <p class="text-gray-700 mb-4">Large-scale event security for 10,000+ attendees including crowd management, VIP protection, and emergency response coordination.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">10,000 attendees</div>
+                            <div class="text-sm text-gray-500">3 days</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">0</div>
+                                <div class="text-xs text-gray-700">Incidents</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">100%</div>
+                                <div class="text-xs text-gray-700">Safety</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">50+</div>
+                                <div class="text-xs text-gray-700">Personnel</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity Implementation -->
+                <div class="portfolio-item cybersecurity card-hover bg-white rounded-xl shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative">
+                        <img src="https://via.placeholder.com/400x300?text=Cybersecurity" alt="Cybersecurity" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-picto-primary text-white px-3 py-1 rounded-full text-sm font-medium">Cybersecurity</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-2">FinanceCorp Digital Security</h3>
+                        <p class="text-gray-700 mb-4">Enterprise-wide cybersecurity framework with threat detection, incident response, and compliance management for financial services.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="text-sm text-gray-500">Enterprise-wide</div>
+                            <div class="text-sm text-gray-500">9 months</div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">99.99%</div>
+                                <div class="text-xs text-gray-700">Detection Rate</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary"><1min</div>
+                                <div class="text-xs text-gray-700">Response Time</div>
+                            </div>
+                            <div>
+                                <div class="text-lg font-bold text-picto-primary">0</div>
+                                <div class="text-xs text-gray-700">Successful Attacks</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Client Success Stories</h2>
+                <p class="text-xl text-gray-700">Hear from our satisfied clients about their security transformations</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-security p-8 rounded-xl" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/80x80?text=JD" alt="Client" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold text-picto-secondary">John Davis</h3>
+                            <p class="text-picto-primary font-medium">CEO, TechCorp</p>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-700 italic text-lg mb-4">"SecureGuard transformed our entire security infrastructure. Their comprehensive approach and cutting-edge technology gave us unprecedented peace of mind. The ROI has been exceptional."</blockquote>
+                    <div class="border-t pt-4">
+                        <p class="text-sm text-gray-500">Project: Corporate Campus Protection</p>
+                        <p class="text-sm text-gray-500">Results: 75% reduction in security incidents, $2.3M cost savings</p>
+                    </div>
+                </div>
+                <div class="bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <img src="https://via.placeholder.com/80x80?text=SM" alt="Client" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold text-picto-secondary">Sarah Martinez</h3>
+                            <p class="text-picto-primary font-medium">CFO, FinanceCorp</p>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-700 italic text-lg mb-4">"The cybersecurity implementation exceeded our expectations. SecureGuard's expertise in financial sector compliance and threat prevention has been invaluable to our operations."</blockquote>
+                    <div class="border-t pt-4">
+                        <p class="text-sm text-gray-500">Project: Enterprise Cybersecurity</p>
+                        <p class="text-sm text-gray-500">Results: 100% compliance achievement, zero successful breaches</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Ready to Join Our Success Stories?</h2>
+            <p class="text-xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Let's discuss how we can secure your organization</p>
+            <a href="contact.html" class="bg-white text-picto-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="400">Start Your Project</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        function filterPortfolio(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const filters = document.querySelectorAll('.portfolio-filter');
+
+            // Update active filter
+            filters.forEach(filter => filter.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter items
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

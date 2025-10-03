@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Process - SecureGuard Security Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --picto-primary: #0f766e;
+            --picto-secondary: #1e293b;
+            --picto-accent: #06b6d4;
+        }
+        .hover\:text-picto-primary:hover {
+            color: var(--picto-primary);
+        }
+        .bg-picto-primary {
+            background-color: var(--picto-primary);
+        }
+        .text-picto-primary {
+            color: var(--picto-primary);
+        }
+        .border-picto-primary {
+            border-color: var(--picto-primary);
+        }
+        .bg-security {
+            background-color: #f8fafc;
+        }
+        .border-security {
+            border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+        }
+        .btn-primary {
+            background-color: var(--picto-primary);
+            border-color: var(--picto-primary);
+        }
+        .btn-primary:hover {
+            background-color: #0a5a52;
+            border-color: #0a5a52;
+        }
+        .timeline-step {
+            position: relative;
+            padding-left: 4rem;
+        }
+        .timeline-step::before {
+            content: '';
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+            width: 2rem;
+            height: 2rem;
+            background-color: var(--picto-primary);
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 0 0 4px var(--picto-primary);
+        }
+        .timeline-step::after {
+            content: '';
+            position: absolute;
+            left: 2rem;
+            top: 3rem;
+            width: 2px;
+            height: calc(100% - 2rem);
+            background-color: #e2e8f0;
+        }
+        .timeline-step:last-child::after {
+            display: none;
+        }
+        .timeline-step.active::before {
+            background-color: white;
+            border-color: var(--picto-primary);
+        }
+        .timeline-step.active::after {
+            background-color: var(--picto-primary);
+        }
+        .step-content {
+            display: none;
+        }
+        .step-content.active {
+            display: block;
+        }
+        .progress-bar {
+            width: 0%;
+            height: 4px;
+            background-color: var(--picto-primary);
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-security">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-picto-secondary">SecureGuard Security</div>
+            <nav class="lg:flex items-center">
+                <ul class="hidden lg:flex menu menu-horizontal text-base font-medium">
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="about.html">About</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="process.html">Process</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-picto-primary px-5 py-3 mx-1 transition-colors" href="services.html">Services</a></li>
+                </ul>
+                <a class="btn btn-primary ml-4 hover:scale-105 transition-transform" href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Our Security Implementation Process</h1>
+            <p class="text-xl opacity-90" data-aos="fade-up" data-aos-delay="200">A comprehensive, systematic approach ensuring optimal protection for your assets</p>
+        </div>
+    </section>
+
+    <!-- Interactive Timeline -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <div class="bg-gray-200 rounded-full h-4 mb-4">
+                        <div class="progress-bar rounded-full"></div>
+                    </div>
+                    <div class="flex justify-between text-sm text-gray-700">
+                        <span>Assessment</span>
+                        <span>Design</span>
+                        <span>Implementation</span>
+                        <span>Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Step 1 -->
+                    <div class="timeline-step card-hover bg-white p-8 rounded-xl shadow-lg cursor-pointer" onclick="showStep(1)" data-aos="fade-up">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-picto-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-4">1</div>
+                                <h3 class="text-2xl font-semibold text-picto-secondary">Risk Assessment</h3>
+                            </div>
+                            <svg class="w-6 h-6 text-picto-primary transform transition-transform" id="arrow-1">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <p class="text-gray-700 text-lg">Thorough evaluation of vulnerabilities, threats, and security requirements through comprehensive analysis.</p>
+                        <div class="step-content mt-6" id="step-1-content">
+                            <div class="bg-security p-6 rounded-lg">
+                                <h4 class="font-semibold text-picto-secondary mb-4">What We Do:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• On-site facility inspection and vulnerability assessment</li>
+                                    <li>• Digital infrastructure security audit</li>
+                                    <li>• Employee security awareness evaluation</li>
+                                    <li>• Regulatory compliance review</li>
+                                    <li>• Threat modeling and risk prioritization</li>
+                                    <li>• Detailed security gap analysis report</li>
+                                </ul>
+                                <div class="mt-4 p-4 bg-white rounded border-l-4 border-picto-primary">
+                                    <p class="text-sm text-gray-700 italic">"Our comprehensive assessment revealed critical vulnerabilities that could have cost millions in damages."</p>
+                                    <p class="text-sm font-medium text-picto-secondary mt-1">- Security Director, TechCorp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="timeline-step card-hover bg-white p-8 rounded-xl shadow-lg cursor-pointer" onclick="showStep(2)" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-picto-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-4">2</div>
+                                <h3 class="text-2xl font-semibold text-picto-secondary">Solution Design</h3>
+                            </div>
+                            <svg class="w-6 h-6 text-picto-primary transform transition-transform" id="arrow-2">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <p class="text-gray-700 text-lg">Custom security strategy development integrating physical, digital, and procedural protections.</p>
+                        <div class="step-content mt-6" id="step-2-content">
+                            <div class="bg-security p-6 rounded-lg">
+                                <h4 class="font-semibold text-picto-secondary mb-4">Our Approach:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• Integrated security system architecture design</li>
+                                    <li>• Technology stack selection and compatibility analysis</li>
+                                    <li>• Budget optimization and ROI projections</li>
+                                    <li>• Implementation timeline and resource planning</li>
+                                    <li>• Staff training program development</li>
+                                    <li>• Maintenance and support strategy</li>
+                                </ul>
+                                <div class="mt-4 p-4 bg-white rounded border-l-4 border-picto-primary">
+                                    <p class="text-sm text-gray-700 italic">"The customized solution perfectly matched our complex requirements and budget constraints."</p>
+                                    <p class="text-sm font-medium text-picto-secondary mt-1">- Operations Manager, FinanceCorp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="timeline-step card-hover bg-white p-8 rounded-xl shadow-lg cursor-pointer" onclick="showStep(3)" data-aos="fade-up" data-aos-delay="400">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-picto-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-4">3</div>
+                                <h3 class="text-2xl font-semibold text-picto-secondary">Implementation</h3>
+                            </div>
+                            <svg class="w-6 h-6 text-picto-primary transform transition-transform" id="arrow-3">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <p class="text-gray-700 text-lg">Professional installation and deployment of security systems with minimal disruption to operations.</p>
+                        <div class="step-content mt-6" id="step-3-content">
+                            <div class="bg-security p-6 rounded-lg">
+                                <h4 class="font-semibold text-picto-secondary mb-4">Execution Excellence:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• Phased implementation to minimize business disruption</li>
+                                    <li>• 24/7 project management and on-site supervision</li>
+                                    <li>• Quality assurance testing at each milestone</li>
+                                    <li>• Staff training and change management</li>
+                                    <li>• System integration and testing</li>
+                                    <li>• Go-live support and troubleshooting</li>
+                                </ul>
+                                <div class="mt-4 p-4 bg-white rounded border-l-4 border-picto-primary">
+                                    <p class="text-sm text-gray-700 italic">"Implementation was seamless with zero downtime during the transition."</p>
+                                    <p class="text-sm font-medium text-picto-secondary mt-1">- IT Director, MegaMart</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="timeline-step card-hover bg-white p-8 rounded-xl shadow-lg cursor-pointer" onclick="showStep(4)" data-aos="fade-up" data-aos-delay="600">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="bg-picto-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-4">4</div>
+                                <h3 class="text-2xl font-semibold text-picto-secondary">Monitoring & Support</h3>
+                            </div>
+                            <svg class="w-6 h-6 text-picto-primary transform transition-transform" id="arrow-4">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <p class="text-gray-700 text-lg">24/7 surveillance, regular maintenance, and ongoing optimization of security measures.</p>
+                        <div class="step-content mt-6" id="step-4-content">
+                            <div class="bg-security p-6 rounded-lg">
+                                <h4 class="font-semibold text-picto-secondary mb-4">Continuous Protection:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• 24/7 Security Operations Center monitoring</li>
+                                    <li>• Regular system maintenance and updates</li>
+                                    <li>• Performance analytics and optimization</li>
+                                    <li>• Incident response and recovery services</li>
+                                    <li>• Compliance monitoring and reporting</li>
+                                    <li>• Emergency support and system upgrades</li>
+                                </ul>
+                                <div class="mt-4 p-4 bg-white rounded border-l-4 border-picto-primary">
+                                    <p class="text-sm text-gray-700 italic">"Their monitoring team detected and resolved a potential threat before it became an incident."</p>
+                                    <p class="text-sm font-medium text-picto-secondary mt-1">- CEO, TechCorp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Assurance -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Quality Assurance & Standards</h2>
+                <p class="text-xl text-gray-700">Every security implementation undergoes rigorous validation</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Complete Coverage</h3>
+                    <p class="text-gray-700">Comprehensive threat mitigation across all security domains and potential vulnerabilities.</p>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">System Integration</h3>
+                    <p class="text-gray-700">Seamless integration with existing infrastructure and business processes without disruption.</p>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Regulatory Compliance</h3>
+                    <p class="text-gray-700">Full compliance with industry standards, regulations, and best practices across all jurisdictions.</p>
+                </div>
+                <div class="text-center card-hover bg-security p-8 rounded-xl" data-aos="fade-up" data-aos-delay="600">
+                    <div class="bg-picto-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-picto-secondary mb-4">Performance Monitoring</h3>
+                    <p class="text-gray-700">Continuous performance monitoring, analytics, and optimization to maintain peak security effectiveness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Journey -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-picto-secondary mb-4">Your Security Journey</h2>
+                <p class="text-xl text-gray-700">From initial consultation to ongoing protection</p>
+            </div>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up">
+                        <div class="bg-picto-primary text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Discovery & Planning</h3>
+                        <p class="text-gray-700 mb-4">Initial consultation, needs assessment, and project planning phase.</p>
+                        <div class="text-sm text-picto-primary font-medium">Week 1-2</div>
+                    </div>
+                    <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                        <div class="bg-picto-primary text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Implementation & Training</h3>
+                        <p class="text-gray-700 mb-4">System deployment, staff training, and go-live support.</p>
+                        <div class="text-sm text-picto-primary font-medium">Weeks 3-8</div>
+                    </div>
+                    <div class="text-center card-hover bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="400">
+                        <div class="bg-picto-primary text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
+                        <h3 class="text-xl font-semibold text-picto-secondary mb-4">Ongoing Partnership</h3>
+                        <p class="text-gray-700 mb-4">Continuous monitoring, maintenance, and security optimization.</p>
+                        <div class="text-sm text-picto-primary font-medium">Ongoing</div>
+                    </div>
+                </div>
+                <div class="text-center mt-12" data-aos="fade-up" data-aos-delay="600">
+                    <a href="contact.html" class="bg-picto-primary text-white px-8 py-4 rounded-lg font-semibold hover:bg-opacity-90 transition-all hover:scale-105">Start Your Journey Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-picto-primary to-picto-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Experience Our Proven Process</h2>
+            <p class="text-xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Join hundreds of satisfied clients who trust SecureGuard with their security</p>
+            <a href="contact.html" class="bg-white text-picto-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="400">Schedule Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-picto-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">SecureGuard Security</div>
+                    <p class="text-gray-300">Professional security services with over 18 years of experience protecting what matters most.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="services.html" class="hover:text-white transition-colors">Physical Security</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Surveillance Systems</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="process.html" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>456 Security Boulevard</li>
+                        <li>Protection City, PC 12345</li>
+                        <li>(555) 987-6543</li>
+                        <li>info@secureguardsecurity.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 SecureGuard Security Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        let activeStep = null;
+
+        function showStep(stepNumber) {
+            const content = document.getElementById(`step-${stepNumber}-content`);
+            const arrow = document.getElementById(`arrow-${stepNumber}`);
+            const step = document.querySelector(`.timeline-step:nth-child(${stepNumber})`);
+
+            if (activeStep === stepNumber) {
+                // Hide current step
+                content.classList.remove('active');
+                arrow.classList.remove('rotate-180');
+                step.classList.remove('active');
+                activeStep = null;
+                updateProgress();
+            } else {
+                // Hide previous step
+                if (activeStep) {
+                    const prevContent = document.getElementById(`step-${activeStep}-content`);
+                    const prevArrow = document.getElementById(`arrow-${activeStep}`);
+                    const prevStep = document.querySelector(`.timeline-step:nth-child(${activeStep})`);
+                    prevContent.classList.remove('active');
+                    prevArrow.classList.remove('rotate-180');
+                    prevStep.classList.remove('active');
+                }
+
+                // Show new step
+                content.classList.add('active');
+                arrow.classList.add('rotate-180');
+                step.classList.add('active');
+                activeStep = stepNumber;
+                updateProgress();
+            }
+        }
+
+        function updateProgress() {
+            const progressBar = document.querySelector('.progress-bar');
+            const progress = activeStep ? (activeStep / 4) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        }
+    </script>
+</body>
+</html>
